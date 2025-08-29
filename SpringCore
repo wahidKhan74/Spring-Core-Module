@@ -1,0 +1,12 @@
+Spring Core is the foundation module of the Spring Framework.
+It is responsible for providing the core features like
+Spring IOC, DI (Beans), AOP, Context.
+
+What is Spring Core?
+Spring Core = IoC (Inversion of Control) + DI (Dependency Injection) + Bean container + AOP foundation.
+
+Spring IoC (Inversion of Control) :
+> IoC (Inversion of Control) is a design principle where the control of creating and managing objects is shifted from the application code to a container
+(in Spring → the IoC Container).
+> In normal Java, you use new keyword to create objects. But With IoC, Spring does it for you and injects them where needed.
+> This makes your code loosely coupled, easier to test, and easier to maintain.
